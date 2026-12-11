@@ -1,0 +1,5 @@
+,Water,Built-up,Vegetation,Bare soil
+Water,1.0,0.0,0.0,0.0
+Built-up,0.0,1.0,0.0,0.0
+Vegetation,0.00017,0.00744,0.99228,0.00011
+Bare soil,0.0,0.18373,0.0,0.81627

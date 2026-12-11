@@ -1,0 +1,43 @@
+zone,item,km2,ci95,n_pts
+Whole RCC,Water 2000,3.0621120000000004,1.085420932765544,174
+Whole RCC,Water 2014,2.8419990000000004,1.0192876531384838,161
+Whole RCC,Water 2024,1.9913235,0.5980884087359658,123
+Whole RCC,Water 2000 lost by 2024,1.8387974999999999,1.072372716310438,77
+Whole RCC,  to built-up,1.0057035,0.8576027389193029,17
+Whole RCC,  to vegetation,0.5142300000000001,0.6209893799121665,6
+Whole RCC,  to bare soil/sand,0.318864,0.22753463451016337,54
+Whole RCC,Water lost 2000-2014,0.453438,0.3872032075080288,28
+Whole RCC,Water lost 2014-2024,1.4402234999999999,1.006195449757543,60
+Whole RCC,Water gained 2000-2024,0.768009,0.588560584933563,26
+Whole RCC,Persistent water,1.2233144999999999,0.1780909018712758,97
+Whole RCC,Built-up 2000,8.639265,1.9506666519790854,71
+Whole RCC,Built-up 2014,9.05457,1.9000500726708842,76
+Whole RCC,Built-up 2024,19.345198500000002,2.7306435112351144,145
+Ponds and standing water (outside Padma zone),Water 2000,2.077356,1.0688703919208595,61
+Ponds and standing water (outside Padma zone),Water 2014,1.7551739999999998,1.0011598958772228,54
+Ponds and standing water (outside Padma zone),Water 2024,1.0771305,0.6143643085598197,45
+Ponds and standing water (outside Padma zone),Water 2000 lost by 2024,1.5389145,1.0511173237172282,28
+Ponds and standing water (outside Padma zone),  to built-up,1.0057035,0.8576027389193029,17
+Ponds and standing water (outside Padma zone),  to vegetation,0.5142300000000001,0.6209893799121665,6
+Ponds and standing water (outside Padma zone),  to bare soil/sand,0.018981,0.015754898924512335,5
+Ponds and standing water (outside Padma zone),Water lost 2000-2014,0.375327,0.38511065844124537,11
+Ponds and standing water (outside Padma zone),Water lost 2014-2024,1.1675925,0.9815719084432215,18
+Ponds and standing water (outside Padma zone),Water gained 2000-2024,0.5386890000000001,0.586075260047221,12
+Ponds and standing water (outside Padma zone),Persistent water,0.5384415000000001,0.19778849800847265,33
+Ponds and standing water (outside Padma zone),Built-up 2000,8.37867,1.9548181400040454,68
+Ponds and standing water (outside Padma zone),Built-up 2014,8.793975,1.9060964661441124,73
+Ponds and standing water (outside Padma zone),Built-up 2024,19.0846035,2.7424024998510235,142
+Padma river zone,Water 2000,0.984756,0.25896819006383315,113
+Padma river zone,Water 2014,1.0868250000000002,0.26840818374343806,107
+Padma river zone,Water 2024,0.914193,0.14747810893726565,78
+Padma river zone,Water 2000 lost by 2024,0.299883,0.2275890055660651,49
+Padma river zone,  to built-up,0.0,0.0,0
+Padma river zone,  to vegetation,0.0,0.0,0
+Padma river zone,  to bare soil/sand,0.299883,0.2275890055660651,49
+Padma river zone,Water lost 2000-2014,0.07811100000000001,0.04189230476382984,17
+Padma river zone,Water lost 2014-2024,0.272631,0.22747062126362083,42
+Padma river zone,Water gained 2000-2024,0.22931999999999997,0.09740581614174791,14
+Padma river zone,Persistent water,0.6848730000000001,0.12899971761345835,64
+Padma river zone,Built-up 2000,0.260595,0.29965182067372104,3
+Padma river zone,Built-up 2014,0.260595,0.29965182067372104,3
+Padma river zone,Built-up 2024,0.260595,0.29965182067372104,3
